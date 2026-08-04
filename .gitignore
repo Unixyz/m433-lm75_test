@@ -1,0 +1,41 @@
+# ===== Keil MDK-ARM (uVision) =====
+Keil/obj/
+Keil/lst/
+Keil/Listings/
+Keil/Objects/
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.i
+*.__i
+*.crf
+*.lnp
+*.dep
+*.iex
+*.build_log.htm
+*.uvguix.*
+JLinkLog.txt
+
+# ===== IAR EWARM =====
+IAR/Debug/
+IAR/settings/
+*.pbd
+*.pbi
+*.pbw
+*.dbgdt
+*.dni
+
+# ===== GCC / Eclipse CDT =====
+GCC/Debug/
+GCC/Release/
+GCC/build/
+.metadata/
+*.o
+*.d
+
+# ===== Editor / OS =====
+*.bak
+.vscode/
+Thumbs.db
